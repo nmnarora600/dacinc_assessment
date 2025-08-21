@@ -1,6 +1,34 @@
-# dacinc
+# Dealer & Vehicle Management API — dacinc Assessment
 
-Spring Boot application.
+This project was developed as part of a technical assessment for **dacinc**.  
+The assignment evaluates attention to detail, adherence to best practices, and ability to deliver a complete solution.
+
+---
+
+## Assessment Overview
+
+**Task 1: Dealer & Vehicle Management API**  
+- Entities:  
+  - Dealer: `id`, `name`, `email`, `subscriptionType (BASIC/PREMIUM)`  
+  - Vehicle: `id`, `dealerId (FK)`, `model`, `price`, `status (AVAILABLE/SOLD)`  
+- Features:  
+  - CRUD REST APIs for dealers and vehicles  
+  - API to fetch vehicles belonging to **PREMIUM** dealers only  
+- Deliverables:  
+  - Spring Boot project with working APIs  
+  - SQL schema (via JPA auto-generation or manual script)  
+  - Postman collection or Swagger for testing  
+
+**Task 2: Payment Gateway Simulation**  
+- Endpoint: `/api/payment/initiate`  
+  - Accepts: `dealerId`, `amount`, `method (UPI/Card/NetBanking)`  
+  - Saves transaction with status `PENDING`  
+  - Auto-updates status → `SUCCESS` after 5 seconds (simulated callback)  
+- (Bonus) Secured with JWT authentication  
+- Deliverables:  
+  - API endpoints with sample requests/responses  
+  - PostgreSQL transaction table  
+
 
 ## Stack
 - Java 17
