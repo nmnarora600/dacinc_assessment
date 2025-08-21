@@ -1,0 +1,25 @@
+spring:
+  application:
+        name: dealers-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/dealersdb
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate.jdbc.time_zone: UTC
+      hibernate.hibernate.hbm2ddl.auto: update
+    database: postgresql
+  jackson:
+    time-zone: UTC
+  data:
+    jdbc:
+      dialect: postgresql
+
+app:
+  jwt:
+    secret: "bXktc3VwZXItc2VjcmV0LWF0LWxlYXN0LTI1Ni1iaXRzLWxvbmcxMjM0NTY3ODkw" # example; replace
+    expiration-minutes: 60
+
